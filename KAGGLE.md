@@ -66,9 +66,11 @@ directly in the kernel.
 | v2 | `ERROR` — torchao workaround worked (LoRA created), but default collator crashed on variable-length batches |
 | v3 | **`COMPLETE`** — padding collator added; loss 2.113 (1 epoch, 48 examples); `SMOKE_TRAINING_OK` |
 
-v3 artifacts downloaded to `kaggle/output/adapter_smoke/` (git-ignored):
+v3 artifacts downloaded to `kaggle/output/adapter_smoke/`:
 `adapter_config.json` (r=64, alpha=128, dropout=0.05, base
 `Qwen/Qwen2.5-0.5B-Instruct`), `adapter_model.safetensors` (135 MB, 336
-tensors, header verified), tokenizer files, and the kernel log. Fixes from
+tensors, header verified), tokenizer files, and the kernel log. The kernel
+log is committed at `kaggle/output/mid-harness-lora-smoke-gpu.log`; the
+adapter weights and tokenizer files stay git-ignored. Fixes from
 v1/v2 (torchao uninstall guard, padding collator) are in both
 `kaggle/kernel/train_smoke.py` and `scripts/train_lora.py`.

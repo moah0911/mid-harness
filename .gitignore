@@ -1,10 +1,17 @@
 /target/
 .venv/
-runs/
 *.jsonl
 runs.jsonl
 adapter/
-kaggle/output/
 .DS_Store
 __pycache__/
 *.pyc
+
+# Committed run artifacts: checker-verified evidence referenced in README
+# and KAGGLE.md. Everything else in runs/ and kaggle/output/ stays ignored.
+runs/*
+!runs/tierc.sh
+!runs/tierc-matrix.jsonl
+!runs/tierb-reruns.jsonl
+kaggle/output/*
+!kaggle/output/mid-harness-lora-smoke-gpu.log

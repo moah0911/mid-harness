@@ -44,7 +44,7 @@ the optional LoRA trainer.
 
 ```bash
 cargo build --release
-cargo test                      # 51 unit + 5 integration tests
+cargo test                      # 55 unit + 7 integration tests
 
 # Deterministic demo (no API keys, no GPU): base agent vs mechanisms
 ./target/release/mid-harness demo --seed 1 --runs 3 --out demo-out
@@ -100,6 +100,34 @@ Smoke results: pairwise N=4 completed a real Docker terminal task
 (create + run a unittest, container output `OK`) in 2 steps; the base
 agent also finished in 2 steps but its unittest output showed an error
 before it claimed completion (single-run anecdote, not a benchmark).
+
+Checker-verified runs are committed under `runs/`:
+
+| Artifact | Content |
+|---|---|
+| `runs/tierc-matrix.jsonl` | 96 checker-verified Docker runs (4 configurations x 24 runs) |
+| `runs/tierb-reruns.jsonl` | 3 follow-up reruns |
+| `runs/tierc.sh` | Driver script: 10 tasks (t1-t10) with instructions and check commands |
+
+All 96 matrix runs use `nvidia/nemotron-3.5-lightning-30b-a3b` via the
+NVIDIA endpoint, fresh `python:3.12-slim` containers, `--max-steps 12`,
+and a post-episode `--check-command` whose exit code is ground truth.
+Results (verified Pass@1 / agent-claimed completion rate):
+
+| Configuration | Runs | Verified Pass@1 | Claimed |
+|---|---:|---:|---:|
+| base (N=1) | 24 | 54.17% | 87.50% |
+| pointwise N=8 | 24 | 41.67% | 95.83% |
+| pairwise N=8 | 24 | 50.00% | 95.83% |
+| decision-only N=8 | 24 | 54.17% | 87.50% |
+
+At this scale Mid-Harness shows no measurable gain over the base agent.
+These are plumbing checks on toy tasks, not a benchmark: the paper's gains
+come from a frontier verifier teacher, a 117k-example distillation corpus,
+and 98 real TerminalBench-Lite tasks, none of which are available here.
+They are kept as honest null results. (The JSONL `task_id` is uniformly
+`docker-task` because runs used `--instruction`; the per-task mapping lives
+in `runs/tierc.sh`.)
 
 Verifier prompts, history truncation (8,000 chars), temperature settings,
 tournament shapes, and fallbacks follow Appendix B.2/B.6; see

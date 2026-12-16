@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":10.804617057,"data":"torchao uninstalled (PEFT compatibility workaround)\n"}
+,{"stream_name":"stdout","time":39.261107633,"data":"torch 2.11.0+cu130 cuda=True\n"}
+,{"stream_name":"stdout","time":39.299549807,"data":"gpu: Tesla T4\n"}
+,{"stream_name":"stdout","time":39.546742374,"data":"dataset file: /kaggle/input/datasets/boyinagowtham911/mid-harness-teacher-smoke/teacher.jsonl\n"}
+,{"stream_name":"stdout","time":39.624357071,"data":"full dataset: 2262 examples, winners={'B': 775, 'TIE': 712, 'A': 775}\n"}
+,{"stream_name":"stdout","time":39.627127129,"data":"smoke subset: 48 examples; base model: Qwen/Qwen2.5-0.5B-Instruct\n"}
+,{"stream_name":"stderr","time":40.016258592,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":44.00380378,"data":"\rMap:   0%|          | 0/48 [00:00\u003c?, ? examples/s]\rMap: 100%|██████████| 48/48 [00:00\u003c00:00, 581.05 examples/s]\n"}
+,{"stream_name":"stderr","time":44.207307994,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":52.230034761,"data":"\rLoading weights:   0%|          | 0/290 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/290 [00:00\u003c01:43,  2.80it/s]\rLoading weights:  80%|████████  | 233/290 [00:00\u003c00:00, 664.15it/s]\rLoading weights: 100%|██████████| 290/290 [00:00\u003c00:00, 566.47it/s]\n"}
+,{"stream_name":"stdout","time":53.078562927,"data":"trainable params: 35,192,832 || all params: 529,225,600 || trainable%: 6.6499\n"}
+,{"stream_name":"stdout","time":61.923761263,"data":"{'loss': '2.113', 'grad_norm': '30.8', 'learning_rate': '5e-05', 'epoch': '1'}\n"}
+,{"stream_name":"stdout","time":61.924348436,"data":"{'train_runtime': '7.929', 'train_samples_per_second': '6.054', 'train_steps_per_second': '0.252', 'train_loss': '2.113', 'epoch': '1'}\n"}
+,{"stream_name":"stderr","time":61.924996918,"data":"\r  0%|          | 0/2 [00:00\u003c?, ?it/s]\r 50%|█████     | 1/2 [00:06\u003c00:06,  6.51s/it]\r100%|██████████| 2/2 [00:07\u003c00:00,  3.51s/it]\r                                             \r\r100%|██████████| 2/2 [00:07\u003c00:00,  3.51s/it]\r                                             \r\r100%|██████████| 2/2 [00:07\u003c00:00,  3.51s/it]\r100%|██████████| 2/2 [00:07\u003c00:00,  3.96s/it]\n"}
+,{"stream_name":"stdout","time":62.561405817,"data":"SMOKE_TRAINING_OK adapter saved to /kaggle/working/adapter_smoke: ['README.md', 'adapter_config.json', 'adapter_model.safetensors', 'chat_template.jinja', 'tokenizer.json', 'tokenizer_config.json']\n"}
+,{"stream_name":"stderr","time":69.003796879,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":69.003842794,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":69.238649166,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":69.238673957,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":70.050920023,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":71.070384077,"data":"[NbConvertApp] Writing 302030 bytes to __results__.html\n"}
+]
