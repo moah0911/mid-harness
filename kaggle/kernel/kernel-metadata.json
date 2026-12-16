@@ -1,0 +1,17 @@
+{
+  "id": "boyinagowtham911/mid-harness-lora-smoke-gpu",
+  "title": "Mid-Harness LoRA Smoke (GPU)",
+  "code_file": "train_smoke.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "accelerator": "GPU_T4",
+  "dataset_sources": [
+    "boyinagowtham911/mid-harness-teacher-smoke"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

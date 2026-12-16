@@ -1,0 +1,25 @@
+[package]
+name = "mid-harness"
+version = "0.1.0"
+edition = "2021"
+description = "Mid-Harness: scaling actions between model and harness for terminal agents (arXiv:2609.39982)"
+license = "MIT OR Apache-2.0"
+rust-version = "1.74"
+
+[lib]
+name = "mid_harness"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mid-harness"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+ureq = { version = "2", features = ["json", "tls"] }
+
+[profile.release]
+opt-level = 3

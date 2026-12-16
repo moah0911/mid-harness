@@ -1,0 +1,14 @@
+{
+  "n": 4,
+  "mechanism": "pairwise",
+  "generator_temperature": 0.8,
+  "verifier_temperature": 0.0,
+  "generator_max_tokens": 16384,
+  "verifier_max_tokens": 2048,
+  "max_steps": 64,
+  "seed": 0,
+  "pivots": 4,
+  "history_char_limit": 8000,
+  "repair_attempts": 1,
+  "completion_markers": ["<task_complete>"]
+}

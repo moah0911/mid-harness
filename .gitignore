@@ -1,0 +1,10 @@
+/target/
+.venv/
+runs/
+*.jsonl
+runs.jsonl
+adapter/
+kaggle/output/
+.DS_Store
+__pycache__/
+*.pyc
